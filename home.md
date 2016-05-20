@@ -5,4 +5,4 @@
  - [Project nomenclature](nomenclature)
  - [Used technologies](technologies)
  - Features
- -- [Gamification](gamification)
+   - [Gamification](gamification)

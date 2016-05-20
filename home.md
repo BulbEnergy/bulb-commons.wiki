@@ -4,5 +4,6 @@
  - [Application locations](locations)
  - [Project nomenclature](nomenclature)
  - [Used technologies](technologies)
+ - [3rd party specifications](api_specs)
  - Features
    - [Gamification](gamification)

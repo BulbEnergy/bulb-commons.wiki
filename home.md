@@ -4,3 +4,5 @@
  - [Application locations](locations)
  - [Project nomenclature](nomenclature)
  - [Used technologies](technologies)
+ - Features
+ -- [Gamification](gamification)

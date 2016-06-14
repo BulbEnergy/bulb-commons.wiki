@@ -11,7 +11,7 @@ All applications start under `docker.dev` host.  You should use this host becaus
 ## Staging:
   - Marketing: dev.bulb.co.uk
   - JoinSite: join.dev.bulb.co.uk
-  - Portal: portal.dev.bulb.co.uk
+  - Portal: my.dev.bulb.co.uk
 
 # Production
   - Marketing: bulb.co.uk

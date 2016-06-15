@@ -1,3 +1,5 @@
+# Before You Ask
+
 Rule is simple -  if doesn't work -> first check this page, If there is no similar question ask technical team and if it's not a bug but expected system behaviour please add a Question/Answer here.
 
 ### JoinSite

@@ -1,12 +1,12 @@
 # API
-## v1.0.0 released 9 June 2016 
+## v1.0.0 released Thu, 9 June 2016, 8am
 https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/1
  - New shared API (Join and Portal APIs merge)
 
 
 # JoinSite
 
-## v2.0.1 released 15 June 2016 
+## v2.0.1 released Wed, 15 June 2016 5:30am
 https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/254
  - Fixed fetching shared API configuration
  - New offline page
@@ -16,7 +16,7 @@ https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/254
 
 # Portal
 
-## v2.0.1 released 15 June 2016 
+## v2.0.1 released Wed, 15 June 2016 5:30am
 https://git.nbcdn.io/agency/BulbEnergy-Portal/merge_requests/223
  - Fixed fetching shared API configuration
  - Don't show ... on Safari on Personal details page 

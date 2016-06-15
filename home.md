@@ -6,5 +6,6 @@
  - [Project nomenclature](nomenclature)
  - [Used technologies](technologies)
  - [3rd party specifications](api_specs)
+ - [Releases&Changelog](changelog)
  - Features
    - [Gamification](gamification)

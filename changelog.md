@@ -1,8 +1,15 @@
 # API
+## v1.0.1 released Thu, 16 June 2016, 3:50am
+https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/3
+ - Improved mandrill configuration (account types)
+ - stopped scheduling reward delivery emails
+ - Fix mandril error handling (store proper information in log)
+ - improved project bootstraping (mostly for developers)
+ - add Origin to CORS headers
+
 ## v1.0.0 released Thu, 9 June 2016, 8am
 https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/1
  - New shared API (Join and Portal APIs merge)
-
 
 # JoinSite
 

@@ -1,4 +1,19 @@
 # API
+
+## v1.1.0 released Fri, 1 Ju 2016, 10am
+https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/14
+ - Send email on displayname change
+ - New feature - invite friend email
+ - New feature - listing invites sent
+ - New feature - referrals endpoints (list active/pending/cancelled/details)
+ - Added `merge_vars` handling
+ - synchronise enrolments
+ - processing referral payments
+ - Pass enrolment reference code to Junifer
+ - Introduced campaigns (not manageable yet)
+ - Marketing flag fix
+ - fixes/improvemnts
+
 ## v1.0.1 released Thu, 16 June 2016, 3:50am
 https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/3
  - Improved mandrill configuration (account types)
@@ -13,6 +28,12 @@ https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/1
 
 # JoinSite
 
+## v2.0.3 released Friday, 1 June 2016, 9:30am
+https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/260
+ - Mobile rendering fixes
+ - Track displayname taken event
+ - some small copy changes
+
 ## v2.0.1 released Wed, 15 June 2016 5:30am
 https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/254
  - Fixed fetching shared API configuration
@@ -22,6 +43,13 @@ https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/254
 
 
 # Portal
+
+## v2.1.0 released Friday, 1 June 2015, 10:30am
+ - New referrals dashboard
+ - Track displayname taken event
+ - fixed typo on ForgotPassword page
+ - style fixes
+ - mobile rendering fixes
 
 ## v2.0.1 released Wed, 15 June 2016 5:30am
 https://git.nbcdn.io/agency/BulbEnergy-Portal/merge_requests/223

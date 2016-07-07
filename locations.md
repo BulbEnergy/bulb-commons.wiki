@@ -18,6 +18,10 @@ All applications start under `docker.dev` host.  You should use this host becaus
   - JoinSite: join.bulb.co.uk
   - Portal: my.bulb.co.uk
 
+# Database management access (phpMyAdmin) : 
+ - Development: http://docker.dev:8888 (only on API stack)
+ - Staging: http://bulb-dev:8103
+ - Production: http://bulb-db1/sql-admin
 
 ### Warning:
 on Production all sites run under https mode, where staging/development runs only on http mode

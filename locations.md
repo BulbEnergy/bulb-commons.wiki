@@ -13,6 +13,12 @@ All applications start under `docker.dev` host.  You should use this host becaus
   - JoinSite: join.dev.bulb.co.uk
   - Portal: my.dev.bulb.co.uk
 
+**Warning: All staging pages are password protected:**
+```
+user : bulb
+password: h5VacHuyEzep3ju
+```
+
 # Production
   - Marketing: bulb.co.uk
   - JoinSite: join.bulb.co.uk

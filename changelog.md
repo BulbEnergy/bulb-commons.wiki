@@ -28,7 +28,7 @@ https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/1
 
 # JoinSite
 
-## v2.0.7 released Friday, 1 Aug 2016, 1:20 pm
+## v2.0.7 released Monday, 1 Aug 2016, 1:20 pm
 https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/271
  - Changed winter uplift copy
  - Enabled all partnerships

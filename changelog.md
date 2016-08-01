@@ -27,6 +27,13 @@ https://git.nbcdn.io/agency/BulbEnergy-API/merge_requests/1
  - New shared API (Join and Portal APIs merge)
 
 # JoinSite
+
+## v2.0.7 released Friday, 1 Aug 2016, 1:20 pm
+https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/271
+ - Changed winter uplift copy
+ - Enabled all partnerships
+ - Copy change in meta tags
+
 ## v2.0.5 released Friday, 29 Jul 2016, 10:30am
 https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite/merge_requests/270
  - Added new partnerships: mgomd

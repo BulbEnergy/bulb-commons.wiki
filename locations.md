@@ -10,16 +10,16 @@ All applications start under `docker.dev` host.  You should use this host becaus
  - Rancher: http://nb-master:8080/apps
 
 ## Staging env:
-  - Marketing: dev.bulb.co.uk
-  - JoinSite: join.dev.bulb.co.uk
-  - Portal: my.dev.bulb.co.uk
- - API: api.dev.bulb.co.uk
+  - Marketing: http://dev.bulb.co.uk
+  - JoinSite: http://join.dev.bulb.co.uk
+  - Portal: http://my.dev.bulb.co.uk
+ - API: http://api.dev.bulb.co.uk
 
 ## Staging2 env:
-  - Marketing: dev2.bulb.co.uk
-  - JoinSite: join2.dev.bulb.co.uk
-  - Portal: my2.dev.bulb.co.uk
-  - API: api.dev2.bulb.co.uk
+  - Marketing: http://dev2.bulb.co.uk
+  - JoinSite: http://join2.dev.bulb.co.uk
+  - Portal: http://my2.dev.bulb.co.uk
+  - API: http://api.dev2.bulb.co.uk
 
 **Warning: All staging pages are password protected:**
 ```
@@ -28,10 +28,10 @@ password: h5VacHuyEzep3ju
 ```
 
 # Production
-  - Marketing: bulb.co.uk
-  - JoinSite: join.bulb.co.uk
-  - Portal: my.bulb.co.uk
-  - API: api.bulb.co.uk
+  - Marketing: http://bulb.co.uk
+  - JoinSite: http://join.bulb.co.uk
+  - Portal: http://my.bulb.co.uk
+  - API: http://api.bulb.co.uk
 
 
 # Database management access (phpMyAdmin) : 

@@ -2,16 +2,24 @@
 All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host
 
 ## Tools
- - Logs: https://logs.nbcdn.io/ - filter logs by `source:bulb-prod-join` for production portal and `source:bulb-prod-join` for JoinSite
+ - Logs: https://logs.nbcdn.io/ - filter logs by `source:bulb-prod` (Only backend logs)
  - TrackJS: https://my.trackjs.com/customer/Login
  - Mandrill: https://mandrillapp.com/login/
  - Auth0: https://manage.auth0.com/
- - Stripe https://dashboard.stripe.com/
+ - Stripe https://dashboard.stripe.com/ 
+ - Rancher: http://nb-master:8080/apps
 
-## Staging:
+## Staging env:
   - Marketing: dev.bulb.co.uk
   - JoinSite: join.dev.bulb.co.uk
   - Portal: my.dev.bulb.co.uk
+ - API: api.dev.bulb.co.uk
+
+## Staging2 env:
+  - Marketing: dev2.bulb.co.uk
+  - JoinSite: join2.dev.bulb.co.uk
+  - Portal: my2.dev.bulb.co.uk
+ - API: api.dev2.bulb.co.uk
 
 **Warning: All staging pages are password protected:**
 ```
@@ -23,6 +31,8 @@ password: h5VacHuyEzep3ju
   - Marketing: bulb.co.uk
   - JoinSite: join.bulb.co.uk
   - Portal: my.bulb.co.uk
+  - API: api.bulb.co.uk
+
 
 # Database management access (phpMyAdmin) : 
  - Development: http://docker.dev:8888 (only on API stack)

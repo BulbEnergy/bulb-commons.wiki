@@ -19,7 +19,7 @@ All applications start under `docker.dev` host.  You should use this host becaus
   - Marketing: dev2.bulb.co.uk
   - JoinSite: join2.dev.bulb.co.uk
   - Portal: my2.dev.bulb.co.uk
- - API: api.dev2.bulb.co.uk
+  - API: api.dev2.bulb.co.uk
 
 **Warning: All staging pages are password protected:**
 ```

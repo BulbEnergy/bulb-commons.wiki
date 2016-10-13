@@ -3,6 +3,7 @@
 ### Resources :
  - [FAQ](bya)
  - [Project Details](locations)
+ - [Local Enviroment](local-env)
  - [3rd party API Documentation](api_specs)
  - [Terminology](terminology)
  - [Releases & Changelog](changelog) -- Hasn't been updated in some time.

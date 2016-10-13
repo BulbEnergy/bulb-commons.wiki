@@ -1,5 +1,7 @@
-All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host
 # Setup
+## Notes
+All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host. You need to be connected to the VPN to do Junifer API calls which are essential for opperation.
+
 ## Ubuntu
 ```
 Install Docker 
@@ -15,9 +17,6 @@ DOCKER_OPTS="--tlsverify --tlscacert=ca.pem --tlscert=server-cert.pem --tlskey=s
 Add 127.0.0.1 docker.dev entry for etc/hosts
 
 You will need to import a copy of the staging mysql database into your local mysql. 
-
-Note:
-You need to be connected to the VPN to do Junifer API calls which are essential.
 ```
 
 ## Addresses

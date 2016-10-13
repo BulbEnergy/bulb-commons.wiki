@@ -4,10 +4,8 @@
  - [FAQ](bya)
  - [Project Details](locations)
  - [3rd party API Documentation](api_specs)
- - [Releases&Changelog](changelog)
  - [Terminology](terminology)
- - Features
-   - [Gamification](gamification)
+ - [Releases&Changelog](changelog)
 
 ### API
  - [Referrals](api_referrals)

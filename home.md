@@ -3,10 +3,9 @@
 ### Resources :
  - [FAQ](bya)
  - [Project Details](locations)
- - [Project nomenclature](nomenclature)
- - [Used technologies](technologies)
- - [3rd party specifications](api_specs)
+ - [3rd party API Documentation](api_specs)
  - [Releases&Changelog](changelog)
+ - [Terminology](terminology)
  - Features
    - [Gamification](gamification)
 

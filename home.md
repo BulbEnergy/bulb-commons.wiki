@@ -5,7 +5,7 @@
  - [Project Details](locations)
  - [3rd party API Documentation](api_specs)
  - [Terminology](terminology)
- - [Releases&Changelog](changelog)
+ - [Releases & Changelog](changelog) -- Hasn't been updated in some time.
 
 ### API
  - [Referrals](api_referrals)

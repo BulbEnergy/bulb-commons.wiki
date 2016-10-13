@@ -2,12 +2,19 @@
 All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host
 
 ## Tools
- - Logs: https://logs.nbcdn.io/ - filter logs by `source:bulb-prod` (Only backend logs)
- - TrackJS: https://my.trackjs.com/customer/Login
- - Mandrill: https://mandrillapp.com/login/
- - Auth0: https://manage.auth0.com/
- - Stripe https://dashboard.stripe.com/ 
- - Rancher: http://nb-master:8080/apps
+- [Desk.com](http://desk.com) - Support Desk/Chat provider
+- Junifer - API we use that to enrol users and manage their account (retrieve bills,statements, submit meter readings etc)
+- EHL - Quote Engine
+- Echoes database - National Grid database of MPAN and MPAN numbers.
+- [TrackJS](https://my.trackjs.com/customer/Login) - API for tracking JS errors
+- [Auth0](https://manage.auth0.com/) - Handles SSO Social Logins and stores backup user registration blobs.
+- MailChimp- Handles bulk email sending and templates.
+- [Mandrill](https://mandrillapp.com/login/) - Mailchimp service for sending templated emails
+- Segment - Analyitics
+- Mixpanel - Analytics
+- [Logs](https://logs.nbcdn.io/) - Graylog, filter logs by source:bulb-prod (Only backend logs)
+- [Stripe](https://dashboard.stripe.com/) - Payment Processor
+- [Rancher](http://nb-master:8080/apps) - Docker conatiner managment
 
 ## Staging env:
   - Marketing: http://dev.bulb.co.uk

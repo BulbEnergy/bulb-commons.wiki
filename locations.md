@@ -23,8 +23,10 @@ Frontend app used to enrol users with Bulb
 - Staging: http://join.dev.bulb.co.uk
 - Staging2: http://join2.dev.bulb.co.uk
 - Production: http://join.bulb.co.uk
+
 ### Git
 https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite
+
 ### Tech
 Angular1.4, Typescript 1.4, Jade, Sass
 
@@ -34,8 +36,10 @@ Frontend app a users dashboard
 - Staging:  http://my.dev.bulb.co.uk
 - Staging2: http://my2.dev.bulb.co.uk
 - Production: http://my.bulb.co.uk
+
 ### Git
 https://git.nbcdn.io/agency/BulbEnergy-Portal
+
 ### Tech
 Angular1.4, Typescript 1.4, Jade, Sass, Commons Angular module and sass shared libraries
 
@@ -44,8 +48,10 @@ Backend API that serves data for all frontend sites
 - Staging: http://api.dev.bulb.co.uk
 - Staging2: http://api.dev2.bulb.co.uk
 - Production: http://api.bulb.co.uk
+
 ###Tech
-Node, Typescript 1.8, Hapi, Redis, Mysql, 
+Node, Typescript 1.8, Hapi, Redis, Mysql,
+
 ### Git
 https://git.nbcdn.io/agency/BulbEnergy-API
 
@@ -59,10 +65,13 @@ PHP-driven Neverbland CMS Frontend app located under bulb.co.uk - it's a website
 - Staging: http://dev.bulb.co.uk
 - Staging2: http://dev2.bulb.co.uk
 - Production: http://bulb.co.uk
-###Admin
+
+### Admin
 %URL%/3hy5r7w
-###Tech
+
+### Tech
 Wordpress, Symfony 1.x, Beanstalk
+
 ### Git
  https://neverbland.beanstalkapp.com/bulb
 

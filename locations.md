@@ -49,13 +49,13 @@ Backend API that serves data for all frontend sites
 - Staging2: http://api.dev2.bulb.co.uk
 - Production: http://api.bulb.co.uk
 
-###Tech
+### Tech
 Node, Typescript 1.8, Hapi, Redis, Mysql,
 
 ### Git
 https://git.nbcdn.io/agency/BulbEnergy-API
 
-###PhpMyAdmin
+### PhpMyAdmin
 - Local: http://docker.dev:8888 (only on API stack)
 - Staging: http://bulb-dev:8103
 - Production: http://bulb-db1/sql-admin

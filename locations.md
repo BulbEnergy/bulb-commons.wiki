@@ -1,7 +1,7 @@
-## Development:
-All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host
+# History Of Bulb
+Reducing back office and undercutting other green energy suppliers. 
 
-## Tools
+# Tools Used
 - [Desk.com](http://desk.com) - Support Desk/Chat provider
 - Junifer - API we use that to enrol users and manage their account (retrieve bills,statements, submit meter readings etc)
 - EHL - Quote Engine
@@ -16,35 +16,57 @@ All applications start under `docker.dev` host.  You should use this host becaus
 - [Stripe](https://dashboard.stripe.com/) - Payment Processor
 - [Rancher](http://nb-master:8080/apps) - Docker conatiner managment
 
-## Staging env:
-  - Marketing: http://dev.bulb.co.uk
-  - JoinSite: http://join.dev.bulb.co.uk
-  - Portal: http://my.dev.bulb.co.uk
- - API: http://api.dev.bulb.co.uk
+# Projects
+## JoinSite/Switching Site
+Frontend app used to enrol users with Bulb
+- Local: http://docker.dev
+- Staging: http://join.dev.bulb.co.uk
+- Staging2: http://join2.dev.bulb.co.uk
+- Production: http://join.bulb.co.uk
+### Git
+https://git.nbcdn.io/agency/BulbEnergy-SwitchingSite
+### Tech
+Angular1.4, Typescript 1.4, Jade, Sass
 
-## Staging2 env:
-  - Marketing: http://dev2.bulb.co.uk
-  - JoinSite: http://join2.dev.bulb.co.uk
-  - Portal: http://my2.dev.bulb.co.uk
-  - API: http://api.dev2.bulb.co.uk
+## Portal/MyBulb
+Frontend app a users dashboard
+- Local: http://docker.dev
+- Staging:  http://my.dev.bulb.co.uk
+- Staging2: http://my2.dev.bulb.co.uk
+- Production: http://my.bulb.co.uk
+### Git
+https://git.nbcdn.io/agency/BulbEnergy-Portal
+### Tech
+Angular1.4, Typescript 1.4, Jade, Sass, Commons Angular module and sass shared libraries
 
-**Warning: All staging pages are password protected:**
-```
-user : bulb
-password: h5VacHuyEzep3ju
-```
+## API
+Backend API that serves data for all frontend sites
+- Staging: http://api.dev.bulb.co.uk
+- Staging2: http://api.dev2.bulb.co.uk
+- Production: http://api.bulb.co.uk
+###Tech
+Node, Typescript 1.8, Hapi, Redis, Mysql, 
+### Git
+https://git.nbcdn.io/agency/BulbEnergy-API
 
-# Production
-  - Marketing: http://bulb.co.uk
-  - JoinSite: http://join.bulb.co.uk
-  - Portal: http://my.bulb.co.uk
-  - API: http://api.bulb.co.uk
+###PhpMyAdmin
+- Local: http://docker.dev:8888 (only on API stack)
+- Staging: http://bulb-dev:8103
+- Production: http://bulb-db1/sql-admin
+
+##MarketingSite
+PHP-driven Neverbland CMS Frontend app located under bulb.co.uk - it's a website powered by our CMS - a simple marketing site. This is currently maintained by Paul.
+- Staging: http://dev.bulb.co.uk
+- Staging2: http://dev2.bulb.co.uk
+- Production: http://bulb.co.uk
+###Admin
+%URL%/3hy5r7w
+###Tech
+Wordpress, Symfony 1.x, Beanstalk
+### Git
+ https://neverbland.beanstalkapp.com/bulb
 
 
-# Database management access (phpMyAdmin) : 
- - Development: http://docker.dev:8888 (only on API stack)
- - Staging: http://bulb-dev:8103
- - Production: http://bulb-db1/sql-admin
 
 ### Warning:
 on Production all sites run under https mode, where staging/development runs only on http mode

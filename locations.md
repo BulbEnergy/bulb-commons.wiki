@@ -60,8 +60,8 @@ https://git.nbcdn.io/agency/BulbEnergy-API
 - Staging: http://bulb-dev:8103
 - Production: http://bulb-db1/sql-admin
 
-##MarketingSite
-PHP-driven Neverbland CMS Frontend app located under bulb.co.uk - it's a website powered by our CMS - a simple marketing site. This is currently maintained by Paul.
+## MarketingSite
+This is a simple PHP-driven Marketing website using the wordpress CMS simple. This has a number of additional administrator tools built into it.
 - Staging: http://dev.bulb.co.uk
 - Staging2: http://dev2.bulb.co.uk
 - Production: http://bulb.co.uk

@@ -1,0 +1,23 @@
+# Testing Accounts
+
+## Staging Only
+|  Purpose 	|   Name	|   Password	|
+|---	|---	|---	|
+|   empty account 	|    nvb_empty@neverbland.com	|   bulbtest	|
+|   electricity	|   nvb_single@neverbland.com	|   bulbtest	|
+|   dual (electricity+gas)	|   nvb_dual@neverbland.com	|   bulbtest	|
+|   electricity eco7 + gas	|   nvb_dualeco7@neverbland.com	|   bulbtest	|
+|   eco7 electricity	|   nvb_eco7@neverbland.com	|   bulbtest	|
+|   MultiProperty	|   nvb_multi@neverbland.com	|   bulbtest	|
+
+Those accounts works only on our local development environments and staging (my.dev.bulb.co.uk/login)
+
+## Live Payment Testing Accounts
+|  Purpose 	|   Name	|   Password	|
+|---	|---	|---	|
+|   Active Stripe	|   amit@bulb.co.uk	|   Auth0 Impersonate 	|
+|   Active Stripe	|   jill_harris03@hotmail.co.uk	|  Auth0 Impersonate  	|
+|   Active DD	|   adrian.daniell@outlook.com	|   Auth0 Impersonate 	|
+|   Active DD	|   atkinsr@btconnect.com	|   Auth0 Impersonate 	|
+|   Pending payment	|   Has to be obtained from Bulb	|   	|
+|   No active 	|   Has to be obtained from Bulb	|   	|

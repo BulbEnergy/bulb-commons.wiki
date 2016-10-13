@@ -7,6 +7,7 @@
  - [3rd party API Documentation](api_specs)
  - [Terminology](terminology)
  - [Testing Accounts](testing-accounts)
+ - [Deployment Process](deployment)
  - [Releases & Changelog](changelog) -- Hasn't been updated in some time.
 
 ### API

@@ -21,3 +21,8 @@
 5.  Git Lab: Create new tag and wait for container to be built
 6.  Rancher: Start new tagged container
 7.  Ranger: Replace old container with new container
+
+##  Rollback
+1. Rancher: Start previous tagged container
+2. Rancher: Replace new container with old container 
+

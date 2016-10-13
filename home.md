@@ -1,8 +1,8 @@
 ## A wiki for all Bulb Projects. 
 
 ### Resources :
- - [Before you ask - most common issues](bya)
- - [Application locations](locations)
+ - [FAQ](bya)
+ - [Project Details](locations)
  - [Project nomenclature](nomenclature)
  - [Used technologies](technologies)
  - [3rd party specifications](api_specs)

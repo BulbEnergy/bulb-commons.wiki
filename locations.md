@@ -70,7 +70,7 @@ This is a simple PHP-driven Marketing website using the wordpress CMS simple. Th
 %URL%/3hy5r7w
 
 ### Tech
-Wordpress, Symfony 1.x, Beanstalk
+Wordpress, Symfony 1.x, Beanstalk, Forum Vanilla (hosted by Vanilla)
 
 ### Git
  https://neverbland.beanstalkapp.com/bulb

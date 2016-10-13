@@ -24,7 +24,7 @@ You will need to import a copy of the staging mysql database into your local mys
 |---	|---	|
 |   API endpoints:	|    http://docker.dev:81/	|
 |   Graphite	|   http://docker.dev:83/	|
-|   Node Remote Debug Port:	|    http://docker.dev:5958	|
+|   Node Remote Debug Port:	|    http://docker.dev:5859	|
 
 ## Useful Commands
 |   	|   	|

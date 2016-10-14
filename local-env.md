@@ -1,6 +1,7 @@
 # Setup
 ## Notes
-All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host. You need to be connected to the VPN to do Junifer API calls which are essential for opperation.
+- You need to be connected to the VPN to do Junifer API calls which are essential for opperation.
+- All applications start under `docker.dev` host.  You should use this host because of CORS setup - 3rd party plugins like Auth0 allow requests only from `docker.dev` host. 
 
 ## Ubuntu
 ```

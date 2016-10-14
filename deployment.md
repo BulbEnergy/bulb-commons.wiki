@@ -4,7 +4,7 @@
 - Production has dedicated mysql and redis so does not use service links.
 - When any service returns 503 it usually means the link between container and LB is broken. Redeploy the upgrade to fix.
 - Production deployments need to be explicitly cleared by the project manager
-- Be very careful specifying docker images that exist.
+- Be very careful specifying docker images.
 
 ## Staging Deployment
 1.  Git Flow: Feature branch 

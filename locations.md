@@ -3,8 +3,8 @@ Reducing back office and undercutting other green energy suppliers.
 
 # Tools Used
 - [Desk.com](http://desk.com) - Support Desk/Chat provider
-- Junifer - API we use that to enrol users and manage their account (retrieve bills,statements, submit meter readings etc)
-- EHL - Quote Engine
+- Junifer - API we use that to enrol users and manage their account (retrieve bills,statements, submit meter readings etc) [Documentation](api_specs)
+- EHL - Quote Engine [Documentation](api_specs)
 - Echoes database - National Grid database of MPAN and MPAN numbers.
 - [TrackJS](https://my.trackjs.com/customer/Login) - API for tracking JS errors
 - [Auth0](https://manage.auth0.com/) - Handles SSO Social Logins and stores backup user registration blobs.

@@ -10,8 +10,8 @@ Reducing back office and undercutting other green energy suppliers.
 - [Auth0](https://manage.auth0.com/) - Handles SSO Social Logins and stores backup user registration blobs.
 - [MailChimp](http://mailchimp.com)- Handles bulk email sending and templates.
 - [Mandrill](https://mandrillapp.com/login/) - Mailchimp service for sending templated emails
-- Segment - Analyitics
-- Mixpanel - Analytics
+- [Segment](https://segment.com/) - Analyitics
+- [Mixpanel](https://mixpanel.com/) - Analytics
 - [Logs](https://logs.nbcdn.io/) - Graylog, filter logs by source:bulb-prod (Only backend logs)
 - [Stripe](https://dashboard.stripe.com/) - Payment Processor
 - [Rancher](http://nb-master:8080/apps) - Docker conatiner managment

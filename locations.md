@@ -62,6 +62,7 @@ https://git.nbcdn.io/agency/BulbEnergy-API
 
 ## MarketingSite
 This is a simple PHP-driven Marketing website using the wordpress CMS simple. This has a number of additional administrator tools built into it.
+- Local: http://bulb.dev
 - Staging: http://dev.bulb.co.uk
 - Staging2: http://dev2.bulb.co.uk
 - Production: http://bulb.co.uk

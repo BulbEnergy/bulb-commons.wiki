@@ -8,7 +8,7 @@ Reducing back office and undercutting other green energy suppliers.
 - Echoes database - National Grid database of MPAN and MPAN numbers.
 - [TrackJS](https://my.trackjs.com/customer/Login) - API for tracking JS errors
 - [Auth0](https://manage.auth0.com/) - Handles SSO Social Logins and stores backup user registration blobs.
-- MailChimp- Handles bulk email sending and templates.
+- [MailChimp](http://mailchimp.com)- Handles bulk email sending and templates.
 - [Mandrill](https://mandrillapp.com/login/) - Mailchimp service for sending templated emails
 - Segment - Analyitics
 - Mixpanel - Analytics

@@ -12,12 +12,18 @@
 
 Those accounts works only on our local development environments and staging (my.dev.bulb.co.uk/login)
 
-## Live Payment Testing Accounts
+## Live Testing Accounts
 |  Purpose 	|   Name	|   Password	|
 |---	|---	|---	|
 |   Active Stripe	|   amit@bulb.co.uk	|   Auth0 Impersonate 	|
 |   Active Stripe	|   jill_harris03@hotmail.co.uk	|  Auth0 Impersonate  	|
 |   Active DD	|   adrian.daniell@outlook.com	|   Auth0 Impersonate 	|
 |   Active DD	|   atkinsr@btconnect.com	|   Auth0 Impersonate 	|
-|   Pending payment	|   Has to be obtained from Bulb	|   	|
-|   No active 	|   Has to be obtained from Bulb	|   	|
+|   Pending payment method	|   Has to be obtained from Bulb	|   	|
+|   No active payment method 	|   Has to be obtained from Bulb	|   	|
+|   Has IGT 	|   hywelwyn@talktalk.net	|   Auth0 Impersonate 	|
+
+## Addresses
+|  Purpose 	|   Postcode	|   Address	|
+|---	|---	|---	|
+|   Has IGT	|   CF31 5DW|   10 Clos Castell Coity, Bridgend 	|

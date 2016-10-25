@@ -28,3 +28,4 @@ Those accounts works only on our local development environments and staging (my.
 |---	|---	|---	|
 |   Has IGT	|   CF31 5DW|   10 Clos Castell Coity, Bridgend 	|
 |   Has IGT	|   E11 1ED|   Plot 13...., then select a flat 	|
+| Has IGT | PR4 6TG | is an IGT. House numbers 1 to 39 |

@@ -27,3 +27,4 @@ Those accounts works only on our local development environments and staging (my.
 |  Purpose 	|   Postcode	|   Address	|
 |---	|---	|---	|
 |   Has IGT	|   CF31 5DW|   10 Clos Castell Coity, Bridgend 	|
+|   Has IGT	|   E11 1ED|   Plot 13...., then select a flat 	|

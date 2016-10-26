@@ -33,6 +33,6 @@ You will need to import a copy of the staging mysql database into your local mys
 |   Portal/Switching Site use local API	|   BULB_API_CONFIG=http://docker.dev:81/config ./start.sh	|
 |   Stop All Containers from host: 	|   docker stop $(docker ps -a -q)	|
 |   Remove all instances |   docker rm $(docker ps -a -q)	|
-| Read Logs from host: | docker logs -f `docker ps | grep "sh /code/build/scrip" | awk '{print $1}'` |
+| Read Logs from host: | docker logs -f `docker ps | grep "[REPLACE]" | awk '{print $1}'` |
 | Recompile Vendor.js | make frontend_compile |
 | Recompile CSS and JS and Jade | gulp watch |

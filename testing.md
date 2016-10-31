@@ -4,7 +4,7 @@
 
 Uses http://codecept.io/
 
-*  gulp compile / gulp tests-compile (Ignore type errors)
+*  gulp compile / gulp tests-compile / gulp watch (Ignore type errors)
 *  npm install -g codeceptjs
 *  npm install -g protractor
 * codeceptjs run --steps

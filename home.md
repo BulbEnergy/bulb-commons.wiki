@@ -9,6 +9,7 @@
  - [Testing Accounts](testing-accounts)
  - [Deployment Process](deployment)
  - [Releases & Changelog](changelog) -- Hasn't been updated in some time.
+- [Testing] (testing)
 
 ### API
  - [Referrals](api_referrals)
